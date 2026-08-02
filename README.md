@@ -24,6 +24,20 @@ This repository provides ready-to-use, verified **HLDS server builds** so hoster
 
 ---
 
+## 📥 Direct Download Links
+
+| Build Version | Direct Download (`wget`) | Notes |
+| :--- | :--- | :--- |
+| **HLDS Build 8684** | `wget https://github.com/EXORTEM/hlds/releases/download/8684/hlds_build_8684.zip` | Engine update release |
+| **HLDS Build 8308** | `wget https://github.com/EXORTEM/hlds/releases/download/8308/hlds_build_8308.zip` | Engine update release |
+| **HLDS Build 8196** | `wget https://github.com/EXORTEM/hlds/releases/download/8196/hlds_build_8196.zip` | Engine update release |
+| **HLDS Build 8177** | `wget https://github.com/EXORTEM/hlds/releases/download/8177/hlds_build_8177.zip` | Engine update release |
+| **HLDS Build 7882** | `wget https://github.com/EXORTEM/hlds/releases/download/7882/hlds_build_7882.zip` | ⚠️ **Last known version compatible with dproto v0.9.582** |
+| **HLDS Build 7559** | `wget https://github.com/EXORTEM/hlds/releases/download/7559/hlds_build_7559.zip` | Legacy build |
+
+> ℹ️ **Important Compatibility Note:**  
+> **Build 7882** is the final HLDS engine version compatible with the last official release of **dproto** (`v0.9.582`). If your server stack relies on dproto for dual-protocol (v47/v48) validation, build 7882 is required.
+
 ## 🚀 Quick Start / How to Use
 
 ### 1. Direct Download
