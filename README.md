@@ -1,4 +1,4 @@
-# 📦 GoldSrc Server Archive
+# 📦 GoldSrc Archive
 
 A download archive of **HLDS (Half-Life Dedicated Server)** builds and classic **Metamod plugins** for Counter-Strike 1.6 and other GoldSrc servers.
 
@@ -12,12 +12,12 @@ SteamCMD (`app_id 90`) is unreliable for HLDS: broken manifests, update loops, i
 
 | Build | Download (`wget`) | Notes |
 | :--- | :--- | :--- |
-| **8684** | `wget https://github.com/EXORTEM/goldsrc-server-archive/releases/download/8684/hlds_build_8684.zip` | Latest |
-| **8308** | `wget https://github.com/EXORTEM/goldsrc-server-archive/releases/download/8308/hlds_build_8308.zip` | |
-| **8196** | `wget https://github.com/EXORTEM/goldsrc-server-archive/releases/download/8196/hlds_build_8196.zip` | |
-| **8177** | `wget https://github.com/EXORTEM/goldsrc-server-archive/releases/download/8177/hlds_build_8177.zip` | |
-| **7882** | `wget https://github.com/EXORTEM/goldsrc-server-archive/releases/download/7882/hlds_build_7882.zip` | ⚠️ Last build compatible with **dproto 0.9.582** |
-| **7559** | `wget https://github.com/EXORTEM/goldsrc-server-archive/releases/download/7559/hlds_build_7559.zip` | Legacy |
+| **8684** | `wget https://github.com/EXORTEM/goldsrc-archive/releases/download/8684/hlds_build_8684.zip` | Latest |
+| **8308** | `wget https://github.com/EXORTEM/goldsrc-archive/releases/download/8308/hlds_build_8308.zip` | |
+| **8196** | `wget https://github.com/EXORTEM/goldsrc-archive/releases/download/8196/hlds_build_8196.zip` | |
+| **8177** | `wget https://github.com/EXORTEM/goldsrc-archive/releases/download/8177/hlds_build_8177.zip` | |
+| **7882** | `wget https://github.com/EXORTEM/goldsrc-archive/releases/download/7882/hlds_build_7882.zip` | ⚠️ Last build compatible with **dproto 0.9.582** |
+| **7559** | `wget https://github.com/EXORTEM/goldsrc-archive/releases/download/7559/hlds_build_7559.zip` | Legacy |
 
 > Old links of the form `github.com/EXORTEM/hlds/releases/download/...` still work and redirect here.
 
