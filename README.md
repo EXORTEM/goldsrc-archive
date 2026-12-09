@@ -1,6 +1,6 @@
-# 📦 GoldSrc Archive
+# 📦 CS 1.6 Server Archive
 
-A download archive of **HLDS (Half-Life Dedicated Server)** builds and classic **Metamod plugins** for Counter-Strike 1.6 and other GoldSrc servers.
+A download archive of **HLDS (Half-Life Dedicated Server)** builds and classic **Metamod plugins** for **Counter-Strike 1.6** servers.
 
 No source code lives here. These are mirrored binaries, kept so server admins can still get them after SteamCMD breaks or the original hosts disappear.
 
@@ -8,7 +8,7 @@ No source code lives here. These are mirrored binaries, kept so server admins ca
 
 ## 🖥️ HLDS builds
 
-SteamCMD (`app_id 90`) is unreliable for HLDS: broken manifests, update loops, incomplete downloads. These are complete, ready-to-unpack server builds.
+SteamCMD (`app_id 90`) is unreliable for HLDS: broken manifests, update loops, incomplete downloads. These are complete, ready-to-unpack CS 1.6 server builds.
 
 | Build | Download (`wget`) | Notes |
 | :--- | :--- | :--- |

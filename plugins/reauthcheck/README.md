@@ -1,7 +1,7 @@
 # 🛡️ ReAuthCheck
 
 
-A Metamod plugin designed for GoldSrc servers running on **ReHLDS** to manage, check, and filter client authentication types, protocol versions, and validation statuses.
+A Metamod plugin designed for Counter-Strike 1.6 servers running on **ReHLDS** to manage, check, and filter client authentication types, protocol versions, and validation statuses.
 
 ---
 
