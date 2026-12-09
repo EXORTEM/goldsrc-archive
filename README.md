@@ -19,6 +19,8 @@ SteamCMD (`app_id 90`) is unreliable for HLDS: broken manifests, update loops, i
 | **7882** | `wget https://github.com/EXORTEM/goldsrc-archive/releases/download/7882/hlds_build_7882.zip` | ⚠️ Last build compatible with **dproto 0.9.582** |
 | **7559** | `wget https://github.com/EXORTEM/goldsrc-archive/releases/download/7559/hlds_build_7559.zip` | Legacy |
 
+> 💡 No `wget`? Every link also works with curl: `curl -LO <url>`.
+>
 > Old links of the form `github.com/EXORTEM/hlds/releases/download/...` still work and redirect here.
 
 ---
@@ -28,13 +30,13 @@ SteamCMD (`app_id 90`) is unreliable for HLDS: broken manifests, update loops, i
 | Plugin | Version | What it does | Download |
 | :--- | :--- | :--- | :--- |
 | **[Dproto](plugins/dproto/)** | 0.9.582 | Lets protocol 47 and 48 clients (Steam and non-Steam) join the same server. By Flasher. Unmaintained since 2017. | [dproto_0_9_582.zip](https://github.com/EXORTEM/goldsrc-archive/releases/download/dproto/dproto_0_9_582.zip) |
-| **[ReAuthCheck](plugins/reauthcheck/)** | 0.1.6 | Checks and filters client auth types (Steam, SteamEmu, RevEmu, etc.) on ReHLDS. | [reauthcheck_0.1.6.zip](https://github.com/EXORTEM/goldsrc-archive/releases/download/reauthchecker/reauthcheck_0.1.6.zip) |
+| **[ReAuthCheck](plugins/reauthcheck/)** | 0.1.6 | Checks and filters client auth types (Steam, SteamEmu, RevEmu, etc.) on ReHLDS. | [reauthcheck_0.1.6.zip](https://github.com/EXORTEM/goldsrc-archive/releases/download/reauthcheck/reauthcheck_0.1.6.zip) |
 
 Both zips contain Linux (`.so`) and Windows (`.dll`) builds plus configs.
 
 ```bash
 wget https://github.com/EXORTEM/goldsrc-archive/releases/download/dproto/dproto_0_9_582.zip
-wget https://github.com/EXORTEM/goldsrc-archive/releases/download/reauthchecker/reauthcheck_0.1.6.zip
+wget https://github.com/EXORTEM/goldsrc-archive/releases/download/reauthcheck/reauthcheck_0.1.6.zip
 ```
  Each plugin folder has its own README with install steps and credits.
 

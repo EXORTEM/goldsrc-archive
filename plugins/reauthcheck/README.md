@@ -22,7 +22,7 @@ A Metamod plugin designed for GoldSrc servers running on **ReHLDS** to manage, c
 
 ## 🚀 Installation
 
-1. Download the latest compiled binaries (`.so` for Linux) ([`reauthcheck_0.1.6.zip`](https://github.com/EXORTEM/goldsrc-archive/releases/download/reauthchecker/reauthcheck_0.1.6.zip)).
+1. Download the latest compiled binaries (`.so` for Linux) ([`reauthcheck_0.1.6.zip`](https://github.com/EXORTEM/goldsrc-archive/releases/download/reauthcheck/reauthcheck_0.1.6.zip)).
 2. Place the plugin binary into your server mod directory (e.g., `cstrike/addons/reauthcheck/`).
 3. Register the plugin in your **Metamod** plugins file (`cstrike/addons/metamod/plugins.ini`):
 
