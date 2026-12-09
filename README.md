@@ -1,4 +1,4 @@
-# 📦 CS 1.6 Server Archive
+# 📦 GoldSrc Archive
 
 A download archive of **HLDS (Half-Life Dedicated Server)** builds and classic **Metamod plugins** for **Counter-Strike 1.6** servers.
 
